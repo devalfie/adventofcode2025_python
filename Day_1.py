@@ -1,9 +1,10 @@
+from pathlib import Path
 import pygame
 import sys
 import math
 
 # Read input
-with open('../day1.txt', 'r') as f:
+with open(Path(__file__).parent / "inputs" / "day1.txt", 'r') as f:
     rotations = [line.strip() for line in f.readlines()]
 
 # Parse rotations

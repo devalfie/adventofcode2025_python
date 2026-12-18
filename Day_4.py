@@ -1,8 +1,9 @@
+from pathlib import Path
 ##rolls of paper == @
 ## The forklists can only access a roll of paper if 
 # there are less than 4 rolls of paper in eight adjacent positions
 
-with open('day4.txt','r') as file:
+with open(Path(__file__).parent / "inputs" / "day4.txt",'r') as file:
     puzzle = file.read().splitlines()
 
 rolls = {complex(x,y) for y, row in enumerate(puzzle) for x, char in enumerate(row) if char == '@'}

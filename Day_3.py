@@ -1,7 +1,8 @@
+from pathlib import Path
 ## Joltage == number formed by the digits on the batteries you've turned on
 ## Largest possible joltage each bank can produce
 
-file = 'day3.txt'
+file = Path(__file__).parent / "inputs" / "day3.txt"
 
 blocks = [[int(x) for x in line.strip()] for line in open(file).readlines()]
 

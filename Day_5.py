@@ -1,5 +1,6 @@
+from pathlib import Path
 # Path to the database file
-db_file = r"c:\VSCODE\day5.txt"
+db_file = Path(__file__).parent / "inputs" / "day5.txt"
 
 def parse_database(filename):
 	with open(filename, 'r') as f:

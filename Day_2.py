@@ -1,3 +1,4 @@
+from pathlib import Path
 def is_invalid_part1(num_str):
     """
     Part 1: ID is invalid if it's made of a sequence repeated exactly twice.
@@ -60,7 +61,7 @@ def solve_part2(ranges):
 
 
 # Read input
-with open('../day2.txt', 'r') as f:
+with open(Path(__file__).parent / "inputs" / "day2.txt", 'r') as f:
     line = f.read().strip()
 
 # Parse ranges
